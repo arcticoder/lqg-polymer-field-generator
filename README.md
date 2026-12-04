@@ -38,7 +38,7 @@ python src/validation/uq_analysis.py
 python -m pytest tests/
 ```
 
-The scripts do not take command-line arguments. Edit the parameters at the top of each script to change a run.
+The example and UQ scripts do not take command-line arguments.
 
 ## Limitations
 
